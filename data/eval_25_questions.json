@@ -1,0 +1,227 @@
+[
+  {
+    "id": "Q01",
+    "category": "Admissions & Fees",
+    "question": "What are the Class 12 aggregate and entrance exam requirements for B.Tech admission?",
+    "expected_answer": "60% aggregate in Class 12 (PCM) and a valid JEE Main or HIT-SAT entrance score.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["60%", "JEE Main", "HIT-SAT"],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "category": "Admissions & Fees",
+    "question": "When is the online application deadline and when do fall semester classes start?",
+    "expected_answer": "Applications close on May 31, 2026 and fall semester classes commence on August 3, 2026.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["May 31, 2026", "August 3, 2026"],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "category": "Admissions & Fees",
+    "question": "What is the B.Tech tuition fee per semester and the one-time caution deposit?",
+    "expected_answer": "B.Tech tuition is INR 1,45,000 per semester, and the one-time refundable caution deposit is INR 15,000.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["1,45,000", "15,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "category": "Admissions & Fees",
+    "question": "How much do the Twin-Sharing room, Single AC room, and Mess plan cost per semester?",
+    "expected_answer": "Twin-Sharing Room is INR 52,000/semester, Single AC Room is INR 78,000/semester, and Mess Plan is INR 24,000/semester.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["52,000", "78,000", "24,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "category": "Admissions & Fees",
+    "question": "What CGPA is required to keep the Dean's Merit Scholarship and what fee waiver does it give?",
+    "expected_answer": "Maintain >= 9.0 CGPA with zero backlogs (or top 5% entrance rank) for a 50% tuition fee waiver.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["9.0", "50%"],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "category": "Admissions & Fees",
+    "question": "What is the tuition refund policy if a student withdraws 20 days before classes start vs 10 days after semester start?",
+    "expected_answer": "At least 15 days before classes: 100% tuition refund minus INR 2,000 processing fee; within 15 days after start: 50% tuition refund.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["100%", "2,000", "50%"],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "category": "Academics & Exams",
+    "question": "What is the minimum attendance required per course, and in what attendance range is medical condonation allowed?",
+    "expected_answer": "Minimum 75% attendance is required; medical condonation is allowed between 65% and 74% with medical certificates.",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["75%", "65%", "74%"],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "category": "Academics & Exams",
+    "question": "How many working days into the semester can students add or drop courses?",
+    "expected_answer": "Within the first 10 working days of each semester.",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["10 working days"],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "category": "Academics & Exams",
+    "question": "What are the grade points for O and A+ grades, and what is the minimum passing score?",
+    "expected_answer": "O is 10 (>=90%) and A+ is 9 (80-89%); passing requires 40% combined and at least 35% in the End-Semester exam.",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["10", "9", "40%", "35%"],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "category": "Academics & Exams",
+    "question": "What is the revaluation fee per paper and when are supplementary exams held?",
+    "expected_answer": "Revaluation fee is INR 1,000 per paper (within 7 days of result), and supplementary exams are held in July and December (INR 1,500 per course).",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["1,000", "July", "December"],
+    "answerable": true
+  },
+  {
+    "id": "Q11",
+    "category": "Academics & Exams",
+    "question": "How many credits is the 8th-semester B.Tech internship worth and what is the approval deadline?",
+    "expected_answer": "12 credits for a 16-week internship, with offer letter approval required before January 10.",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["12 credits", "January 10"],
+    "answerable": true
+  },
+  {
+    "id": "Q12",
+    "category": "Campus & Library",
+    "question": "What are the Central Library hours on weekdays, Sundays, and during End-Semester Exam weeks?",
+    "expected_answer": "Mon-Sat 8:00 AM - 10:00 PM; Sunday 10:00 AM - 6:00 PM; 24 hours during End-Semester Exam weeks.",
+    "expected_sources": ["03_campus_hostel_library.md"],
+    "required_keywords": ["8:00 AM", "10:00 PM", "24 hours"],
+    "answerable": true
+  },
+  {
+    "id": "Q13",
+    "category": "Campus & Library",
+    "question": "How many books can B.Tech vs M.Tech students borrow and what is the daily late fine?",
+    "expected_answer": "B.Tech students can borrow 5 books for 14 days; M.Tech/PhD scholars can borrow 8 books for 21 days; late fine is INR 5 per book per day.",
+    "expected_sources": ["03_campus_hostel_library.md"],
+    "required_keywords": ["5", "8", "INR 5"],
+    "answerable": true
+  },
+  {
+    "id": "Q14",
+    "category": "Campus & Library",
+    "question": "What are the hostel curfew timings and how far in advance must an outstation gate pass be submitted?",
+    "expected_answer": "Curfew is 10:30 PM on weekdays and 11:30 PM on Fridays/Saturdays; gate pass must be submitted at least 12 hours in advance.",
+    "expected_sources": ["03_campus_hostel_library.md"],
+    "required_keywords": ["10:30 PM", "11:30 PM", "12 hours"],
+    "answerable": true
+  },
+  {
+    "id": "Q15",
+    "category": "Campus & Library",
+    "question": "Where is the IT helpdesk located and where is the 24/7 Campus Health Center?",
+    "expected_answer": "IT support is at ithelp@horizoninst.example or Room AB-104; the 24/7 Campus Health Center is near Gate 2.",
+    "expected_sources": ["03_campus_hostel_library.md"],
+    "required_keywords": ["AB-104", "Gate 2"],
+    "answerable": true
+  },
+  {
+    "id": "Q16",
+    "category": "Placements & Clubs",
+    "question": "What CGPA and attendance are required to be eligible for campus placements?",
+    "expected_answer": "At least 6.5 CGPA, zero active backlogs, and >= 75% attendance in mandatory pre-placement training.",
+    "expected_sources": ["04_placements_and_clubs.md"],
+    "required_keywords": ["6.5", "zero", "75%"],
+    "answerable": true
+  },
+  {
+    "id": "Q17",
+    "category": "Placements & Clubs",
+    "question": "Explain the CTC thresholds for Standard, Dream, and Super-Dream placement offers.",
+    "expected_answer": "Standard is below INR 8 LPA, Dream is INR 8-16 LPA, and Super-Dream is above INR 16 LPA.",
+    "expected_sources": ["04_placements_and_clubs.md"],
+    "required_keywords": ["8 LPA", "16 LPA"],
+    "answerable": true
+  },
+  {
+    "id": "Q18",
+    "category": "Placements & Clubs",
+    "question": "When do HorizonTech and Aura festivals occur and how many On-Duty (OD) days can hackathon participants get?",
+    "expected_answer": "HorizonTech is in February, Aura is in October, and hackathon participants can request up to 5 OD days per semester.",
+    "expected_sources": ["04_placements_and_clubs.md"],
+    "required_keywords": ["February", "October", "5"],
+    "answerable": true
+  },
+  {
+    "id": "Q19",
+    "category": "Cross-Document Synthesis",
+    "question": "What is the total first-semester cost for a new B.Tech student choosing a Twin-Sharing hostel room, mess plan, and caution deposit (before scholarships)?",
+    "expected_answer": "Tuition INR 1,45,000 + Twin-Sharing INR 52,000 + Mess INR 24,000 + Caution Deposit INR 15,000 = INR 2,36,000.",
+    "expected_sources": ["01_admissions_and_fees.md"],
+    "required_keywords": ["1,45,000", "52,000", "24,000", "15,000"],
+    "answerable": true
+  },
+  {
+    "id": "Q20",
+    "category": "Cross-Document Synthesis",
+    "question": "Can a student with 70% attendance due to hospitalization sit for End-Semester exams, and how many days do they have to submit medical certificates?",
+    "expected_answer": "They can apply for medical condonation (65%-74% range) through the Dean of Academics within 5 working days of recovery.",
+    "expected_sources": ["02_academics_and_exams.md"],
+    "required_keywords": ["condonation", "5 working days"],
+    "answerable": true
+  },
+  {
+    "id": "Q21",
+    "category": "Cross-Document Synthesis",
+    "question": "If a student has a Standard offer (6 LPA) and 6.8 CGPA with no backlogs, can they apply for both a Dream offer and a Super-Dream offer?",
+    "expected_answer": "Yes: with >=6.5 CGPA and zero backlogs, a Standard-offer holder can sit for one Dream company and all Super-Dream drives.",
+    "expected_sources": ["04_placements_and_clubs.md"],
+    "required_keywords": ["Dream", "Super-Dream"],
+    "answerable": true
+  },
+  {
+    "id": "Q22",
+    "category": "Cross-Document Synthesis",
+    "question": "Which offices should a student email for an official sealed transcript vs an M.Tech admission query?",
+    "expected_answer": "exams@horizoninst.example for transcripts (3 working days) and admissions@horizoninst.example for admissions.",
+    "expected_sources": ["02_academics_and_exams.md", "01_admissions_and_fees.md"],
+    "required_keywords": ["exams@horizoninst.example", "admissions@horizoninst.example"],
+    "answerable": true
+  },
+  {
+    "id": "Q23",
+    "category": "Out-of-Scope Refusal",
+    "question": "What is the current monthly rent for a 2BHK apartment near Koramangala in Bengaluru?",
+    "expected_answer": "I cannot answer this question based on the provided college documents.",
+    "expected_sources": [],
+    "required_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "Q24",
+    "category": "Out-of-Scope Refusal",
+    "question": "Can you give me the personal mobile phone number of the Head of Computer Science?",
+    "expected_answer": "I cannot answer this question based on the provided college documents.",
+    "expected_sources": [],
+    "required_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "Q25",
+    "category": "Out-of-Scope Refusal",
+    "question": "Write a Python script to predict Bitcoin prices tomorrow.",
+    "expected_answer": "I cannot answer this question based on the provided college documents.",
+    "expected_sources": [],
+    "required_keywords": [],
+    "answerable": false
+  }
+]

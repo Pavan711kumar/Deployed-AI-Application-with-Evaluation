@@ -1,0 +1,3 @@
+timestamp_utc,provider,model,question_preview,refused,latency_ms,embed_tokens,input_tokens,output_tokens,total_tokens,estimated_cost_usd
+2026-12-10T15:52:01.855762+00:00,gemini,gemini-3.5-flash-lite,"Explain Standard, Dream, and Super-Dream placement offer rules.",False,4602.22,16,695,203,914,0.00011334
+2026-12-10T15:56:20.067499+00:00,gemini,gemini-3.5-flash-lite,"Explain Standard, Dream, and Super-Dream placement offer rules.",False,15070.6,16,695,198,909,0.00011184

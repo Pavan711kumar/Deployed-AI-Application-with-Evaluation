@@ -1,0 +1,9 @@
+chromadb>=1.5.9
+google-genai>=2.31.0
+openai>=2.48.0
+pandas>=2.3.0
+pymupdf>=1.24.0
+python-dotenv>=1.2.2
+rich>=13.9.4
+streamlit>=1.32.0
+pytest>=9.0.3
