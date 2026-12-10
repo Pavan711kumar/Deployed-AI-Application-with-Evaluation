@@ -2,6 +2,9 @@
 
 ## 1. Executive Summary & Use Case
 
+- **Live Deployed Demo:** https://deployed-ai-application-with-evaluation-awmubvby6slearmzla5nx4.streamlit.app/
+- **GitHub Repository:** https://github.com/Pavan711kumar/Deployed-AI-Application-with-Evaluation
+
 **CampusAssist AI** is an end-to-end Retrieval-Augmented Generation (RAG) college FAQ assistant built for **Horizon Institute of Technology**. Prospective applicants and enrolled students routinely search across scattered PDFs and policy pages for tuition fees, hostel rules, attendance condonation, exam revaluation, library borrowing limits, and placement eligibility. CampusAssist AI unifies these policies into an interactive **Streamlit** application backed by **ChromaDB**, grounded source citations, per-query **token & USD cost tracking**, and an automated **25-question evaluation suite**.
 
 ---

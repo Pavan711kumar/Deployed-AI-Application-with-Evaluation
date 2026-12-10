@@ -2,7 +2,7 @@
 
 A full-stack **Retrieval-Augmented Generation (RAG)** web application built with **Streamlit** and **ChromaDB** for a real-world college FAQ assistant (**Horizon Institute of Technology**), featuring **inline source citations**, **per-query token & USD cost tracking**, **safety guardrails**, an automated **25-question evaluation suite**, and cloud deployment configurations.
 
-- **Live Demo URL:** `https://<your-deployed-app>.streamlit.app` *(Deploy in 2 minutes using the guide below and paste your live URL here before LMS submission.)*
+- **Live Demo URL:** https://deployed-ai-application-with-evaluation-awmubvby6slearmzla5nx4.streamlit.app/
 
 ---
 
