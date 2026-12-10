@@ -43,29 +43,20 @@ def mask_secret(value: str | None) -> str:
     return f"****{cleaned[-4:]}"
 
 
-def _has_streamlit_secrets_file() -> bool:
-    candidates = (
-        Path(".streamlit/secrets.toml"),
-        Path.home() / ".streamlit" / "secrets.toml",
-    )
-    return any(p.is_file() for p in candidates)
-
-
 def _read_setting(name: str, default: str | None = None) -> str | None:
-    """Read setting from OS environment first, then Streamlit st.secrets if a secrets file exists."""
+    """Read setting from OS environment first, then Streamlit st.secrets safely without warnings."""
     env_val = os.getenv(name)
     if env_val is not None and env_val.strip() != "":
         return env_val.strip()
-    if _has_streamlit_secrets_file():
-        try:
-            import streamlit as st
+    try:
+        import streamlit as st
 
-            if name in st.secrets:
-                sec_val = str(st.secrets[name]).strip()
-                if sec_val:
-                    return sec_val
-        except Exception:  # noqa: BLE001 - safe outside Streamlit runtime
-            pass
+        if st.secrets.load_if_toml_exists() and name in st.secrets:
+            sec_val = str(st.secrets[name]).strip()
+            if sec_val:
+                return sec_val
+    except Exception:  # noqa: BLE001 - safe outside Streamlit runtime
+        pass
     return default
 
 
